@@ -1,0 +1,51 @@
+5
+M006
+Inside Out 2
+SU
+Animation/Comedy
+Kelsey Mann
+2024
+96
+Studio 1 XXI
+50000
+12:00
+M007
+Deadpool & Wolverine
+17+
+Action/Comedy
+Shawn Levy
+2024
+128
+Studio 2 XXI
+60000
+14:30
+M008
+Kingdom of the Apes
+13+
+Action/Sci-Fi
+Wes Ball
+2024
+145
+Studio 3 CGV
+55000
+17:00
+M009
+Furiosa: Mad Max
+17+
+Action/Adventure
+George Miller
+2024
+148
+IMAX Studio
+75000
+19:45
+M010
+Joker: Folie a Deux
+17+
+Crime/Drama
+Todd Phillips
+2024
+138
+Studio 4 Cinepolis
+50000
+22:15

@@ -1,0 +1,51 @@
+5
+M006
+Kung Fu Panda 4
+SU
+Animation/Action
+Mike Mitchell
+2024
+94
+Studio 1 XXI
+45000
+11:30
+M007
+Godzilla x Kong
+13+
+Action/Sci-Fi
+Adam Wingard
+2024
+115
+Studio 2 XXI
+50000
+13:45
+M008
+Bad Boys: Ride or Die
+17+
+Action/Comedy
+Adil & Bilall
+2024
+115
+Studio 3 CGV
+55000
+16:15
+M009
+A Quiet Place: Day One
+13+
+Horror/Sci-Fi
+Michael Sarnoski
+2024
+99
+IMAX Studio
+70000
+18:30
+M010
+Despicable Me 4
+SU
+Animation/Comedy
+Chris Renaud
+2024
+94
+Studio 4 Cinepolis
+50000
+20:45
